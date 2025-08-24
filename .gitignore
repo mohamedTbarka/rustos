@@ -1,0 +1,21 @@
+# Build output
+/target/
+**/target/
+
+# Boot artifacts (already under target, but be explicit)
+target/**/*.bin
+target/**/*.img
+target/**/*.iso
+
+# Logs and helper outputs
+*.log
+*_exit_code.txt
+
+# Rust/Cargo backups
+**/*.rs.bk
+
+# Editor/OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp

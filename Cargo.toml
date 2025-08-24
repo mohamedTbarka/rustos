@@ -1,0 +1,16 @@
+[package]
+name = "os"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Bootloader used by bootimage to create bootable disk image
+bootloader = "0.9.23"
+# For CPU instructions like hlt
+x86_64 = "0.14.11"
+
+[profile.dev]
+panic = "abort"
+
+[profile.release]
+panic = "abort"
